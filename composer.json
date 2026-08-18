@@ -1,0 +1,68 @@
+{
+    "name": "alex-kassel/laravel-worklog-manager",
+    "description": "Multichannel session, activity, and time-tracking pipeline engine with pluggable processor chains and user identification for PHP 8.2+ and Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alexander Macenko",
+            "email": "alexander.macenko@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/alex-kassel/laravel-worklog-manager",
+    "support": {
+        "issues": "https://github.com/alex-kassel/laravel-worklog-manager/issues",
+        "source": "https://github.com/alex-kassel/laravel-worklog-manager"
+    },
+    "keywords": [
+        "laravel",
+        "worklog",
+        "session-tracking",
+        "time-tracking",
+        "rfc3339",
+        "pipeline",
+        "webhooks",
+        "docs-as-code"
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/events": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/pipeline": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AlexKassel\\LaravelWorklogManager\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AlexKassel\\LaravelWorklogManager\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AlexKassel\\LaravelWorklogManager\\Providers\\WorklogManagerServiceProvider"
+            ],
+            "aliases": {
+                "WorklogManager": "AlexKassel\\LaravelWorklogManager\\Facades\\WorklogManager"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
